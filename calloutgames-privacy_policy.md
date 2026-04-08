@@ -116,7 +116,7 @@ We may update this privacy policy from time to time. Changes will be reflected b
 If you have questions about this privacy policy, contact:
 
 **SamSha Studios**
-Email: [your email here]
+Email: sam@deathbydice.com
 
 ---
 
